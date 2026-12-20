@@ -1,6 +1,8 @@
 # Explorer
 Welcome to the official repository for the app Explorer. This file will give you a tour of the entire repostiory.
-## Navigating the repository
+## Navigating the repository.
+
+Project has been archived because it's no longer being maintained. Visit [Artemis Hub](https://www.artemishub.space) for updates on the Artemis Program.
 
 ### Code Tab
 <img width="500" height="570" alt="Code Tab" src="https://github.com/user-attachments/assets/783c7b5f-8de5-489f-8730-9cd3f2e60e31" />
